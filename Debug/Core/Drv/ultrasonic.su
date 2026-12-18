@@ -1,5 +1,0 @@
-../Core/Drv/ultrasonic.c:22:6:Us_Init	32	static
-../Core/Drv/ultrasonic.c:48:13:delay_us	24	static
-../Core/Drv/ultrasonic.c:55:6:Us_Trigger	8	static
-../Core/Drv/ultrasonic.c:70:6:Us_EchoIsr	24	static
-../Core/Drv/ultrasonic.c:95:13:Us_GetLast	24	static,ignoring_inline_asm

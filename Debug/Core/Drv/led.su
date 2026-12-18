@@ -1,5 +1,0 @@
-../Core/Drv/led.c:15:13:write_pin	24	static
-../Core/Drv/led.c:21:6:Led_Init	16	static
-../Core/Drv/led.c:34:6:Led_Set	16	static
-../Core/Drv/led.c:45:6:Led_Toggle	16	static
-../Core/Drv/led.c:53:6:Led_Get	16	static

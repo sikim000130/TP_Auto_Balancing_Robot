@@ -1,5 +1,0 @@
-../Core/Drv/encoder.c:24:6:Encoder_Init	24	static
-../Core/Drv/encoder.c:44:6:Encoder_Update	32	static
-../Core/Drv/encoder.c:65:9:Encoder_GetCount	16	static
-../Core/Drv/encoder.c:70:7:Encoder_GetSpeed	16	static
-../Core/Drv/encoder.c:75:6:Encoder_Reset	16	static

@@ -1,7 +1,0 @@
-../Core/App/tune.c:49:13:fmt_f	7
-../Core/App/tune.c:68:13:print_help	1
-../Core/App/tune.c:73:13:print_all	6
-../Core/App/tune.c:104:13:parse_float	14
-../Core/App/tune.c:140:13:exec_line	26
-../Core/App/tune.c:227:6:Tune_Init	2
-../Core/App/tune.c:235:6:Tune_Task	10

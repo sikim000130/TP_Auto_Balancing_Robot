@@ -1,9 +1,0 @@
-../Core/Drv/vmon.c:28:13:window_reset	2
-../Core/Drv/vmon.c:36:13:process	6
-../Core/Drv/vmon.c:59:6:Vmon_Init	6
-../Core/Drv/vmon.c:77:6:Vmon_OnHalf	2
-../Core/Drv/vmon.c:84:6:Vmon_OnFull	2
-../Core/Drv/vmon.c:91:6:Vmon_OnError	2
-../Core/Drv/vmon.c:98:6:Vmon_TakeWindow	1
-../Core/Drv/vmon.c:107:10:Vmon_GetErrorCount	1
-../Core/Drv/vmon.c:112:10:Vmon_GetVrefCal	1
