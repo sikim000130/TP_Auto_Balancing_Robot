@@ -1,0 +1,5 @@
+../Core/Drv/led.c:15:13:write_pin	2
+../Core/Drv/led.c:21:6:Led_Init	4
+../Core/Drv/led.c:34:6:Led_Set	4
+../Core/Drv/led.c:45:6:Led_Toggle	2
+../Core/Drv/led.c:53:6:Led_Get	2

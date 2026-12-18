@@ -1,0 +1,6 @@
+../Core/Drv/btn.c:19:13:read_down	24	static
+../Core/Drv/btn.c:25:6:Btn_Init	24	static
+../Core/Drv/btn.c:42:6:Btn_Update	32	static
+../Core/Drv/btn.c:62:6:Btn_IsDown	16	static
+../Core/Drv/btn.c:67:6:Btn_GetRaw	16	static
+../Core/Drv/btn.c:72:6:Btn_Pressed	16	static

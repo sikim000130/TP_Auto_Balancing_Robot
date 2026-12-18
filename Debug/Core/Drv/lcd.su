@@ -1,0 +1,10 @@
+../Core/Drv/lcd.c:26:13:expander_write	24	static
+../Core/Drv/lcd.c:40:13:send_nibble	24	static
+../Core/Drv/lcd.c:46:13:send_byte	24	static
+../Core/Drv/lcd.c:55:6:Lcd_Init	24	static
+../Core/Drv/lcd.c:97:9:Lcd_GetAddr	4	static
+../Core/Drv/lcd.c:102:6:Lcd_IsOk	4	static
+../Core/Drv/lcd.c:107:10:Lcd_GetErrorCount	4	static
+../Core/Drv/lcd.c:112:6:Lcd_Reinit	8	static
+../Core/Drv/lcd.c:117:6:Lcd_Print	24	static
+../Core/Drv/lcd.c:131:6:Lcd_Service	48	static

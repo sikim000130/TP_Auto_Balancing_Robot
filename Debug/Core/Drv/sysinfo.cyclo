@@ -1,0 +1,9 @@
+../Core/Drv/sysinfo.c:11:27:bkp_reg	1
+../Core/Drv/sysinfo.c:16:13:Sys_ReadResetCause	9
+../Core/Drv/sysinfo.c:34:13:Sys_ResetName	8
+../Core/Drv/sysinfo.c:48:6:Sys_BackupInit	4
+../Core/Drv/sysinfo.c:66:10:Sys_BootCountIncrement	1
+../Core/Drv/sysinfo.c:73:10:Sys_BkpRead	2
+../Core/Drv/sysinfo.c:78:6:Sys_BkpWrite	3
+../Core/Drv/sysinfo.c:85:10:Sys_GetBorLevelRaw	1
+../Core/Drv/sysinfo.c:90:13:Sys_BorName	5

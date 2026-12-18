@@ -1,0 +1,5 @@
+../Core/App/bal_ctrl.c:8:14:clampf	16	static
+../Core/App/bal_ctrl.c:19:6:BalCtrl_Reset	16	static
+../Core/App/bal_ctrl.c:25:7:BalCtrl_Compute	64	static
+../Core/App/bal_ctrl.c:54:7:BalCtrl_Deadband	48	static
+../Core/App/bal_ctrl.c:66:6:BalCtrl_Split	40	static

@@ -1,0 +1,5 @@
+../Core/Drv/motor.c:20:13:apply	40	static
+../Core/Drv/motor.c:44:6:Motor_Init	32	static
+../Core/Drv/motor.c:62:6:Motor_SetDuty	16	static
+../Core/Drv/motor.c:76:7:Motor_GetDuty	16	static
+../Core/Drv/motor.c:81:6:Motor_StopAll	16	static

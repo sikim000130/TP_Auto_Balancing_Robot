@@ -1,0 +1,3 @@
+../Core/App/attitude.c:7:6:Att_Init	24	static
+../Core/App/attitude.c:14:6:Att_Reset	16	static
+../Core/App/attitude.c:20:7:Att_Update	24	static

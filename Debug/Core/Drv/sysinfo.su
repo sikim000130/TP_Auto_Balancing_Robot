@@ -1,0 +1,9 @@
+../Core/Drv/sysinfo.c:11:27:bkp_reg	16	static
+../Core/Drv/sysinfo.c:16:13:Sys_ReadResetCause	24	static
+../Core/Drv/sysinfo.c:34:13:Sys_ResetName	16	static
+../Core/Drv/sysinfo.c:48:6:Sys_BackupInit	32	static
+../Core/Drv/sysinfo.c:66:10:Sys_BootCountIncrement	16	static
+../Core/Drv/sysinfo.c:73:10:Sys_BkpRead	16	static
+../Core/Drv/sysinfo.c:78:6:Sys_BkpWrite	16	static
+../Core/Drv/sysinfo.c:85:10:Sys_GetBorLevelRaw	4	static
+../Core/Drv/sysinfo.c:90:13:Sys_BorName	16	static

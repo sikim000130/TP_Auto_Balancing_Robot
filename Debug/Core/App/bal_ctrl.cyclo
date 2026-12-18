@@ -1,0 +1,5 @@
+../Core/App/bal_ctrl.c:8:14:clampf	3
+../Core/App/bal_ctrl.c:19:6:BalCtrl_Reset	1
+../Core/App/bal_ctrl.c:25:7:BalCtrl_Compute	8
+../Core/App/bal_ctrl.c:54:7:BalCtrl_Deadband	7
+../Core/App/bal_ctrl.c:66:6:BalCtrl_Split	3
